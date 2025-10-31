@@ -77,6 +77,7 @@ public class SimpleBoardGame {
         scanner.close();
     }
 
+    // test comment
     public static void main(String[] args) {
         SimpleBoardGame game = new SimpleBoardGame();
         game.run();
